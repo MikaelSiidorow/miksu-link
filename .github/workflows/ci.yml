@@ -22,4 +22,7 @@ jobs:
       - run: pnpm check
       - run: pnpm lint
       - run: pnpm build
+        env:
+          KV_REST_API_URL: http://127.0.0.1:1
+          KV_REST_API_TOKEN: unused
       - run: node smoke.mjs

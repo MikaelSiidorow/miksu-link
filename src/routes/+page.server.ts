@@ -1,5 +1,5 @@
 import { fail } from '@sveltejs/kit';
-import { kv } from '@vercel/kv';
+import { getKV } from '../lib/server/kv';
 import { message, setError, superValidate } from 'sveltekit-superforms/server';
 import { zod4 } from 'sveltekit-superforms/adapters';
 import { z } from 'zod';
@@ -42,6 +42,7 @@ export const actions: Actions = {
 		}
 
 		const { url, slug } = form.data;
+		const kv = getKV();
 
 		if (slug) {
 			const existingSlug = await kv.get(slug);
