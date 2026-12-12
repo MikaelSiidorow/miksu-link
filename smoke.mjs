@@ -3,6 +3,7 @@ import { preview } from 'vite';
 
 const server = await preview({ preview: { host: '127.0.0.1', port: 0 } });
 try {
+	assert.ok(server.resolvedUrls);
 	const [base] = server.resolvedUrls.local;
 	for (const [path, button] of [
 		['/', 'Shorten URL'],
