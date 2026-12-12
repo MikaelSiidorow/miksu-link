@@ -13,7 +13,7 @@
 		"enabled": true,
 		"schedule": ["before 6am on the first day of the month"],
 		"minimumReleaseAge": null,
-		"automerge": true
+		"automerge": false
 	},
 	"vulnerabilityAlerts": {
 		"minimumReleaseAge": null,

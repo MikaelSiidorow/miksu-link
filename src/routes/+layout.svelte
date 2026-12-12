@@ -2,7 +2,7 @@
 	import { dev } from '$app/env';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit';
+	import { injectSpeedInsights } from '@vercel/speed-insights';
 	import { inject } from '@vercel/analytics';
 	import '../app.css';
 
@@ -13,7 +13,7 @@
 	let { children }: Props = $props();
 
 	inject({ mode: dev ? 'development' : 'production' });
-	injectSpeedInsights();
+	injectSpeedInsights({ route: page.route.id });
 </script>
 
 <main class="flex min-h-svh w-full flex-col items-center gap-4 p-4">

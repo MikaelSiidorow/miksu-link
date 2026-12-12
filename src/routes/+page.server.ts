@@ -38,7 +38,7 @@ export const actions: Actions = {
 		const form = await superValidate(request, zod4(schema));
 
 		if (!form.valid) {
-			fail(400, { form });
+			return fail(400, { form });
 		}
 
 		const { url, slug } = form.data;
@@ -53,7 +53,7 @@ export const actions: Actions = {
 		const pageSlug = slug ?? generateSlug();
 		const result = await kv.set(pageSlug, url);
 		if (result !== 'OK') {
-			fail(500, { form });
+			return fail(500, { form });
 		}
 
 		const createdUrl = new URL(`/${pageSlug}`, baseUrl).toString();
