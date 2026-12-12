@@ -1,0 +1,6 @@
+engineStrict: true
+allowBuilds:
+  '@sveltejs/kit': true
+  '@vercel/speed-insights': true
+overrides:
+  '@mapbox/node-pre-gyp>tar': ^8.0.2
