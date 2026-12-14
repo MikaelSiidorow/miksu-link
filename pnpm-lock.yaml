@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@mapbox/node-pre-gyp>tar': ^8.0.2
+  '@mapbox/node-pre-gyp>tar': ^8.1.7
 
 importers:
 
@@ -249,7 +249,7 @@ importers:
         specifier: ^5.60.2
         version: 5.60.2(@typescript-eslint/types@8.75.0)
       svelte-check:
-        specifier: ^4.7.0
+        specifier: ^4.7.9
         version: 4.7.9(picomatch@4.0.7)(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
       sveltekit-superforms:
         specifier: ^3.1.0
